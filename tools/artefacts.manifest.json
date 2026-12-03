@@ -35,11 +35,11 @@
     "peppol-bis-3": {
       "kind": "git",
       "group": "build",
-      "version": "3.0.22",
+      "version": "3.1.0",
       "source": "https://github.com/OpenPEPPOL/peppol-bis-invoice-3",
       "repo": "https://github.com/OpenPEPPOL/peppol-bis-invoice-3",
-      "tag": "3.0.22",
-      "commit": "38d693d71d28d813781323a6ca97324edcc4d239",
+      "tag": "3.1.0",
+      "commit": "35f81dfd97a01043af84e4c546686fd6ff824877",
       "licence": "see repository (not redistributed; fetched at build time)"
     },
     "schxslt2": {
